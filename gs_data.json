@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-11-24T01:11:48Z",
+  "updated": "2026-12-07T05:52:05Z",
   "source": "https://scholar.google.com/citations?user=Y3LoyksAAAAJ&hl=en",
   "fetch_strategy": "html",
   "scholar_id": "Y3LoyksAAAAJ",
@@ -13,14 +13,14 @@
     "Evolutionary Computation"
   ],
   "metrics": {
-    "citations": 90,
-    "citations_recent": 89,
+    "citations": 91,
+    "citations_recent": 90,
     "h_index": 5,
     "h_index_recent": 5,
     "i10_index": 2,
     "i10_index_recent": 2
   },
-  "citedby": 90,
+  "citedby": 91,
   "hindex": 5,
   "publication_count": 13,
   "publications": [
@@ -34,6 +34,17 @@
       "type": "journal",
       "eprint_url": null,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y3LoyksAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=Y3LoyksAAAAJ:Se3iqnhoufwC"
+    },
+    {
+      "id": "Y3LoyksAAAAJ:5nxA0vEk-isC",
+      "title": "DScale: Scaling Block-Diffusion Speculative Decoding with Adaptive Verification",
+      "authors": "R Chen, M Xu, Z Fang, K Ye, C Xu",
+      "venue": "arXiv preprint arXiv:2609.37532",
+      "year": 2026,
+      "citations": 1,
+      "type": "preprint",
+      "eprint_url": "https://arxiv.org/abs/2609.37532",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y3LoyksAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=Y3LoyksAAAAJ:5nxA0vEk-isC"
     },
     {
       "id": "Y3LoyksAAAAJ:hqOjcs7Dif8C",
@@ -67,17 +78,6 @@
       "type": "preprint",
       "eprint_url": "https://arxiv.org/abs/2607.04164",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y3LoyksAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=Y3LoyksAAAAJ:0EnyYjriUFMC"
-    },
-    {
-      "id": "Y3LoyksAAAAJ:5nxA0vEk-isC",
-      "title": "DScale: Scaling Block-Diffusion Speculative Decoding with Adaptive Verification",
-      "authors": "R Chen, M Xu, Z Fang, K Ye, C Xu",
-      "venue": "arXiv preprint arXiv:2609.37532",
-      "year": 2026,
-      "citations": 0,
-      "type": "preprint",
-      "eprint_url": "https://arxiv.org/abs/2609.37532",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y3LoyksAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=Y3LoyksAAAAJ:5nxA0vEk-isC"
     },
     {
       "id": "Y3LoyksAAAAJ:8k81kl-MbHgC",
@@ -173,6 +173,10 @@
       "num_citations": 20,
       "title": "HGraphScale: Hierarchical Graph Learning for Autoscaling Microservice Applications in Container-based Cloud Computing"
     },
+    "Y3LoyksAAAAJ:5nxA0vEk-isC": {
+      "num_citations": 1,
+      "title": "DScale: Scaling Block-Diffusion Speculative Decoding with Adaptive Verification"
+    },
     "Y3LoyksAAAAJ:hqOjcs7Dif8C": {
       "num_citations": 1,
       "title": "Dynamic Microservice Applications Deployment in Clouds Based on Multi-Tasking Genetic Programming"
@@ -184,10 +188,6 @@
     "Y3LoyksAAAAJ:0EnyYjriUFMC": {
       "num_citations": 0,
       "title": "BrownoutMoE: Structure-Aware Expert Grouping for Efficient and Accurate LLM Web-based Services"
-    },
-    "Y3LoyksAAAAJ:5nxA0vEk-isC": {
-      "num_citations": 0,
-      "title": "DScale: Scaling Block-Diffusion Speculative Decoding with Adaptive Verification"
     },
     "Y3LoyksAAAAJ:8k81kl-MbHgC": {
       "num_citations": 0,

@@ -1,16 +1,15 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-08T01:16:25Z",
+  "updated": "2026-12-09T01:10:13Z",
   "source": "https://scholar.google.com/citations?user=Y3LoyksAAAAJ&hl=en",
   "fetch_strategy": "html",
   "scholar_id": "Y3LoyksAAAAJ",
   "name": "Zhengxin Fang",
-  "affiliation": "Ph.D. candidate, Victoria University of Wellington",
+  "affiliation": "Postdoc, Shenzhen Institutes of Advanced Technology , Chinese Academy of Science",
   "interests": [
     "Cloud Computing",
-    "Service Computing",
-    "Reinforcement Learning",
-    "Evolutionary Computation"
+    "Agentic Workflow",
+    "AI Infra"
   ],
   "metrics": {
     "citations": 91,
